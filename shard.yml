@@ -1,0 +1,10 @@
+name: ara3438
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Berries Soil Mixer — mixes soil for berry bushes by volume: compost, drainage material, base soil and cost (ARA 3438, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3438:
+    main: src/main.cr
