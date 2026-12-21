@@ -1,0 +1,33 @@
+{
+ "n": 3438,
+ "name": "Berries Soil Mixer",
+ "function": "mixes soil for berry bushes by volume: compost, drainage material, base soil and cost",
+ "palette": "#e879f9",
+ "layout": "bench",
+ "port": 34380,
+ "defaults": [
+  60.0,
+  30.0,
+  20.0,
+  0.8
+ ],
+ "result": [
+  18.0,
+  12.0,
+  30.0,
+  48.0
+ ],
+ "inputs": [
+  "Total mix (litres)",
+  "Compost (%)",
+  "Drainage material (%)",
+  "Cost per litre"
+ ],
+ "outputs": [
+  "Compost (litres)",
+  "Drainage material (litres)",
+  "Base soil (litres)",
+  "Mix cost"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"44\" cy=\"70\" r=\"20\" fill=\"#e879f9\"/><circle cx=\"76\" cy=\"70\" r=\"20\" fill=\"#e879f9\" opacity=\".7\"/><circle cx=\"60\" cy=\"44\" r=\"18\" fill=\"#e879f9\" opacity=\".85\"/><path d=\"M60 28 #e879f964 18 74 12 86 12\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"6\"/></svg>"
+}
